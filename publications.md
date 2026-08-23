@@ -13,7 +13,7 @@ title: Publications
 ---
 ## Conference Paper
 
-- [MoE-based Mamba for Multi-scene Universal Remote Sensing Semantic Segmentation]([in_press](https://ieeexplore.ieee.org/abstract/document/11209171))<br>Jie Zhang, Mingwen Shao\*, **Xiaodong Tan**, Xiangyong Cao<br>IEEE International Conference on Multimedia & Expo, Nantes, France. June 30 to July 4, 2025.<br>\[[Link](https://ieeexplore.ieee.org/abstract/document/11209171)\] \[[Code](https://github.com/quanquans931225/MoE-SegMamba)\]
+- [MoE-based Mamba for Multi-scene Universal Remote Sensing Semantic Segmentation](https://ieeexplore.ieee.org/abstract/document/11209171)<br>Jie Zhang, Mingwen Shao\*, **Xiaodong Tan**, Xiangyong Cao<br>IEEE International Conference on Multimedia & Expo, Nantes, France. June 30 to July 4, 2025.<br>\[[Link](https://ieeexplore.ieee.org/abstract/document/11209171)\] \[[Code](https://github.com/quanquans931225/MoE-SegMamba)\]
 
 - [Uncertainty-Aware Diffusion Model for Real-World Image Dehazing](https://ieeexplore.ieee.org/document/10935007)<br>Yuanjian Qiao, Mingwen Shao\*, **Xiaodong Tan**, Lingzhuang Meng<br>International Conference on Machine Learning and Cybernetics, Miyazaki, Japan. September, 2024.<br>\[[Link](https://ieeexplore.ieee.org/document/10935007)\]
 
