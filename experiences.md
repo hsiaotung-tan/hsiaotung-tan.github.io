@@ -4,9 +4,9 @@ permalink: /experiences/index.html
 title: Experiences
 ---
 
-## Goertek Optical
+## Goeroptics
 
-- Engineer (? perhaps)
+- A Programmer
 - Jul. 2025 - Current
 
 
