@@ -27,6 +27,7 @@ If you are interested in any aspect of me, I am always open to discussions and c
 
 ## News and Updates
 
+- **Nov. 2026**: Professional odd-jobber.
 - **Apr. 2025**：At leisure.
 <!-- - **May 2024**: Another work. -->
 
