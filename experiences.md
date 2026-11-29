@@ -4,9 +4,9 @@ permalink: /experiences/index.html
 title: Experiences
 ---
 
-## Goeroptics
+## Goeroptics & Goertek
 
-- A Programmer
+- Jack of All Trades, did a little bit of everything and a whole lot of nothing—mostly making sure things didn't catch on fire.
 - Jul. 2025 - Current
 
 
