@@ -1,0 +1,9 @@
+{% if site.analytics.enabled %}
+
+<script id="analytics-config" type="application/json">
+    {{ site.analytics | jsonify }}
+</script>
+
+<script src="{{ '/assets/js/analytics.js' | relative_url }}" defer></script>
+
+{% endif %}

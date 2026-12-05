@@ -50,7 +50,7 @@ links:
   #   url: /blogs/
 
 # http://en.wikipedia.org/wiki/List_of_tz_database_time_zones
-timezone: China/Beijing
+timezone: Asia/Hong_Kong
 future: true
 highlighter: rouge
 # markdown: kramdown
@@ -83,3 +83,30 @@ disqus:
 
 include: [".htaccess"]
 exclude: ["lib", "config.rb", "Capfile", "config", "log", "Rakefile", "Rakefile.rb", "tmp", "less", "minimal-mistakes.sublime-project", "minimal-mistakes.sublime-workspace"]
+
+
+# ==================================================
+# Analytics Configuration
+# ==================================================
+
+analytics:
+  enabled: true
+
+  # 页面完全加载后，再延迟多少毫秒加载统计脚本
+  delay: 1000
+
+  # Counter.dev
+  counter:
+    enabled: true
+    id: "4c8f7caa-2b55-46cd-a995-2c4633303773"
+    utcoffset: 8
+
+  # Google Analytics 4
+  google_analytics:
+    enabled: false
+    id: "G-T5N5JY1E21"
+
+  # Google Tag Manager
+  google_tag_manager:
+    enabled: false
+    id: "GTM-55N65K8S"
