@@ -405,3 +405,55 @@ img.mfp-img{width:auto;max-width:100%;height:auto;display:block;line-height:0;-w
     height: 1em;
     fill: currentColor;
 }
+
+/* ==========================================
+   Native image lightbox
+   ========================================== */
+
+.site-lightbox {
+    position: fixed;
+    inset: 0;
+    margin: auto;
+    border: 0;
+    padding: 0;
+    background: transparent;
+    max-width: 95vw;
+    max-height: 95vh;
+    overflow: visible;
+}
+
+.site-lightbox::backdrop {
+    background: rgba(0, 0, 0, 0.85);
+}
+
+.site-lightbox img {
+    display: block;
+    width: auto;
+    height: auto;
+    max-width: 90vw;
+    max-height: 85vh;
+    object-fit: contain;
+    margin: auto;
+}
+
+.site-lightbox-close {
+    position: absolute;
+    top: 0;
+    right: 0;
+    transform: translateY(-100%);
+    padding: 0 8px;
+    border: 0;
+    background: transparent;
+    color: #fff;
+    font-size: 32px;
+    line-height: 1;
+    cursor: pointer;
+}
+
+html:has(.site-lightbox[open]) {
+    overflow: hidden;
+}
+
+.toc h3 {
+    cursor: pointer;
+}
