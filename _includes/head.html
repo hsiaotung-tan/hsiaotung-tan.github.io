@@ -40,9 +40,24 @@
 <!-- <link rel="stylesheet" href="{{ site.url }}/assets/css/fonts.css"> -->
 <!-- For all browsers -->
 <!-- <link rel="stylesheet" href="{{ site.url }}/assets/css/main.css"> -->
+<!-- Preload critical fonts -->
+<link rel="preload"
+      href="{{ '/assets/fonts/pt-serif-400-subset.woff2' | relative_url }}"
+      as="font"
+      type="font/woff2"
+      crossorigin>
+
+<link rel="preload"
+      href="{{ '/assets/fonts/pt-sans-narrow-700-subset.woff2' | relative_url }}"
+      as="font"
+      type="font/woff2"
+      crossorigin>
+
+<!-- Main stylesheet -->
 <link rel="stylesheet"
       href="{{ '/assets/css/bundle.css' | relative_url }}">
-      
+
+
 <meta http-equiv="cleartype" content="on">
 
 <!-- Load Modernizr -->
