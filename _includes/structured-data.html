@@ -1,0 +1,41 @@
+{% if page.url == "/" or page.url == "/index.html" %}
+<script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "ProfilePage",
+    "url": {{ '/' | absolute_url | jsonify }},
+    "mainEntity": {
+        "@type": "Person",
+        "@id": {{ '/' | absolute_url | append: '#person' | jsonify }},
+        "name": {{ site.owner.name | jsonify }},
+        "alternateName": [
+            "Hsiao-Tung Tan",
+            "谭效东"
+        ],
+        "url": {{ '/' | absolute_url | jsonify }},
+        "description": {{ site.description | jsonify }},
+        "knowsAbout": [
+            "Computer Vision",
+            "Multimodal Learning",
+            "Bioinformatics"
+        ],
+        "sameAs": [
+            {{ site.owner.scholar | jsonify }},
+            {{ site.owner.orcid | jsonify }},
+            {{ site.owner.researchgate | jsonify }},
+            {{ site.owner.github | prepend: 'https://github.com/' | jsonify }}
+        ]
+    }
+}
+</script>
+
+<script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": {{ site.title | jsonify }},
+    "alternateName": "Hsiao-Tung",
+    "url": {{ '/' | absolute_url | jsonify }}
+}
+</script>
+{% endif %}
