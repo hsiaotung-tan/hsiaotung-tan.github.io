@@ -4,7 +4,12 @@ layout: page
 
 # About Me
 
-<img src="/images/MyPic.webp" class="floatpic" decoding="async">
+<img src="/images/MyPic.webp"
+     class="floatpic"
+     width="600"
+     height="800"
+     alt="Profile photo"
+     decoding="async">
 
 Here is **Hsiao-Tung Tan (Xiaodong, 谭效东)**.<br>
 
