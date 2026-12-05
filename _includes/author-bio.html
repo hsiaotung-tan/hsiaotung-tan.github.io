@@ -2,27 +2,27 @@
 
 <p>{{ site.owner.bio }}</p>
 
-{% if site.owner.email %}<p style="text-indent:0;margin-top:1.5em;"><a href="mailto:{{ site.owner.email }}" target="_blank"><i class="fa-solid fa-envelope fa-fw"></i> Email</a></p>{% endif %}
+{% if site.owner.email %}<p style="text-indent:0;margin-top:1.5em;"><a href="mailto:{{ site.owner.email }}" target="_blank"><span class="bio-icon" aria-hidden="true">{% include icons/solid/envelope.svg %}</span> Email</a></p>{% endif %}
 
-{% if site.owner.cv %}<p style="text-indent:0;"><a href="{{ site.owner.cv }}"><i class="fa-solid fa-file fa-fw"></i> My CV</a></p>{% endif %}
+{% if site.owner.cv %}<p style="text-indent:0;"><a href="{{ site.owner.cv }}"><span class="bio-icon" aria-hidden="true">{% include icons/solid/file.svg %}</span> My CV</a></p>{% endif %}
 
-{% if site.owner.twitter %}<p style="text-indent:0;"><a href="https://twitter.com/{{ site.owner.twitter }}"><i class="fa-brands fa-x-twitter fa-fw"></i> Twitter</a></p>{% endif %}
+{% if site.owner.twitter %}<p style="text-indent:0;"><a href="https://twitter.com/{{ site.owner.twitter }}"><span class="bio-icon" aria-hidden="true">{% include icons/brands/x-twitter.svg %}</span> Twitter</a></p>{% endif %}
 
-{% if site.owner.facebook %}<p style="text-indent:0;"><a href="https://facebook.com/{{ site.owner.facebook }}"><i class="fa-brands fa-facebook fa-fw"></i> Facebook</a></p>{% endif %}
+{% if site.owner.facebook %}<p style="text-indent:0;"><a href="https://facebook.com/{{ site.owner.facebook }}"><span class="bio-icon" aria-hidden="true">{% include icons/brands/facebook.svg %}</span> Facebook</a></p>{% endif %}
 
-{% if site.owner.google_plus %}<p style="text-indent:0;"><a href="{{ site.owner.google_plus }}"><i class="fa-brands fa-google-plus fa-fw"></i> Google+</a></p>{% endif %}
+{% if site.owner.google_plus %}<p style="text-indent:0;"><a href="{{ site.owner.google_plus }}"><span class="bio-icon" aria-hidden="true">{% include icons/brands/google-plus.svg %}</span> Google+</a></p>{% endif %}
 
-{% if site.owner.linkedin %}<p style="text-indent:0;"><a href="https://linkedin.com/in/{{ site.owner.linkedin }}"><i class="fa-brands fa-linkedin-in fa-fw"></i> LinkedIn</a></p>{% endif %}
+{% if site.owner.linkedin %}<p style="text-indent:0;"><a href="https://linkedin.com/in/{{ site.owner.linkedin }}"><span class="bio-icon" aria-hidden="true">{% include icons/brands/linkedin-in.svg %}</span> LinkedIn</a></p>{% endif %}
 
-{% if site.owner.instagram %}<p style="text-indent:0;"><a href="https://instagram.com/{{ site.owner.instagram }}"><i class="fa-brands fa-instagram fa-fw"></i> Instagram</a></p>{% endif %}
+{% if site.owner.instagram %}<p style="text-indent:0;"><a href="https://instagram.com/{{ site.owner.instagram }}"><span class="bio-icon" aria-hidden="true">{% include icons/brands/instagram.svg %}</span> Instagram</a></p>{% endif %}
 
-{% if site.owner.github %}<p style="text-indent:0;"><a href="https://github.com/{{ site.owner.github }}"><i class="fa-brands fa-github fa-fw"></i> Github</a></p>{% endif %}
+{% if site.owner.github %}<p style="text-indent:0;"><a href="https://github.com/{{ site.owner.github }}"><span class="bio-icon" aria-hidden="true">{% include icons/brands/github.svg %}</span> Github</a></p>{% endif %}
 
-{% if site.owner.scholar%}<p style="text-indent:0;"><a href="{{ site.owner.scholar}}"><i class="fa-brands fa-google-scholar fa-fw"></i> Google Scholar</a></p>{% endif %}
+{% if site.owner.scholar%}<p style="text-indent:0;"><a href="{{ site.owner.scholar}}"><span class="bio-icon" aria-hidden="true">{% include icons/brands/google-scholar.svg %}</span> Google Scholar</a></p>{% endif %}
 
-{% if site.owner.researchgate %}<p style="text-indent:0;"><a href="{{ site.owner.researchgate}}"><i class="fa-brands fa-researchgate fa-fw"></i> ResearchGate</a></p>{% endif %}
+{% if site.owner.researchgate %}<p style="text-indent:0;"><a href="{{ site.owner.researchgate}}"><span class="bio-icon" aria-hidden="true">{% include icons/brands/researchgate.svg %}</span> ResearchGate</a></p>{% endif %}
 
-{% if site.owner.researchgate %}<p style="text-indent:0;"><a href="{{ site.owner.orcid}}"><i class="fa-brands fa-orcid fa-fw"></i> ORCiD</a></p>{% endif %}
+{% if site.owner.orcid %}<p style="text-indent:0;"><a href="{{ site.owner.orcid}}"><span class="bio-icon" aria-hidden="true">{% include icons/brands/orcid.svg %}</span> ORCiD</a></p>{% endif %}
 
-{% if site.owner.bilibili %}<p style="text-indent:0;"><a href="https://space.bilibili.com/{{ site.owner.bilibili }}"><i class="fa-brands fa-bilibili fa-fw"></i> Bilibili</a></p>{% endif %}
+{% if site.owner.bilibili %}<p style="text-indent:0;"><a href="https://space.bilibili.com/{{ site.owner.bilibili }}"><span class="bio-icon" aria-hidden="true">{% include icons/brands/bilibili.svg %}</span> Bilibili</a></p>{% endif %}
 
