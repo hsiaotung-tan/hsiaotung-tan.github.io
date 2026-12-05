@@ -1,7 +1,8 @@
 ---
 layout: page
-permalink: /experiences/index.html
 title: Experiences
+permalink: /experiences/
+description: "Educational background, research experiences, and professional activities of Hsiao-Tung Tan (Xiaodong Tan)."
 ---
 
 ## Goeroptics & Goertek

@@ -1,7 +1,8 @@
 ---
 layout: page
-permalink: /awards/index.html
 title: Awards
+permalink: /awards/
+description: "Academic honors, awards, and achievements of Hsiao-Tung Tan (Xiaodong Tan)."
 ---
 
 ## Scholarships

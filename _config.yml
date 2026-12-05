@@ -1,7 +1,14 @@
-title: Hsiao-Tung
-# description: Two roads diverged in woods, I took the one less traveled by.
-#Comment out url when working locally to resolve base urls correctly
-url: https://hsiaotung.top
+title: "Hsiao-Tung Tan (Xiaodong Tan)"
+description: "Personal academic website of Hsiao-Tung Tan (Xiaodong Tan, 谭效东), featuring research interests, publications, awards, and academic experiences."
+url: "https://hsiaotung.top"
+baseurl: ""
+lang: en
+locale: en_US
+logo: /images/logo.png
+
+
+plugins:
+  - jekyll-sitemap
 
 # Owner/author information
 owner:

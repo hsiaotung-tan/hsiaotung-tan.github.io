@@ -1,7 +1,8 @@
 ---
 layout: page
-permalink: /publications/index.html
 title: Publications
+permalink: /publications/
+description: "Research publications and academic papers by Hsiao-Tung Tan (Xiaodong Tan)."
 ---
 
 > (†: equal contribution, *: corresponding author)

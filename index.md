@@ -1,5 +1,7 @@
 ---
 layout: page
+title: About Me
+description: "Personal academic website of Hsiao-Tung Tan (Xiaodong Tan, 谭效东), with research interests in computer vision, multimodal learning, and bioinformatics."
 ---
 
 # About Me
