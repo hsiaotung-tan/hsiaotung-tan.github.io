@@ -1,4 +1,37 @@
-resources/*
-node_modules/*
-public/*
-_site/*
+# Jekyll
+_site/
+.jekyll-cache/
+.jekyll-metadata
+.sass-cache/
+
+# Ruby / Bundler
+.bundle/
+vendor/bundle/
+
+# Node.js
+node_modules/
+
+# Generated resources
+resources/
+public/
+
+# Python
+__pycache__/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs
+*.log
+
+# Local environment
+.env
+.env.*
+!.env.example
