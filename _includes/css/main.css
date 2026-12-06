@@ -482,85 +482,6 @@ html:has(.site-lightbox[open]) {
         max-width: 100%;
         height: auto;
     }
-
-
-/* Mobile social and academic links */
-.article-author-top {
-    display: flex;
-    flex-direction: row;
-    flex-wrap: nowrap;
-    align-items: center;
-    gap: 18px;
-
-    float: none;
-    box-sizing: border-box;
-    width: auto;
-
-    margin: 0 16px 20px;
-    padding: 8px 0 10px;
-
-    overflow-x: auto;
-    overflow-y: hidden;
-    white-space: nowrap;
-
-    -webkit-overflow-scrolling: touch;
-
-    scrollbar-width: thin;
-    scrollbar-color: #ccc transparent;
-
-    border-bottom: 1px solid #e5e5e5;
-}
-    
-/* 隐藏侧边栏头像 */
-.article-author-top > .bio-photo {
-    display: none;
-}
-
-/* 隐藏不包含链接的个人简介 */
-.article-author-top > p:not(:has(a)) {
-    display: none;
-}
-
-/* 社交链接横向排列 */
-.article-author-top > p {
-    flex: 0 0 auto;
-    margin: 0 !important;
-    padding: 0;
-
-    font-size: 0.8rem;
-    font-style: normal;
-    text-indent: 0;
-}
-
-/* 图标与文字垂直居中 */
-.article-author-top p a {
-    display: inline-flex;
-    align-items: center;
-    gap: 5px;
-
-    white-space: nowrap;
-    text-decoration: none;
-}
-
-/* 图标大小 */
-.article-author-top .bio-icon {
-    font-size: 1em;
-    flex-shrink: 0;
-}
-
-/* 横向滚动条 */
-.article-author-top::-webkit-scrollbar {
-    height: 3px;
-}
-
-.article-author-top::-webkit-scrollbar-thumb {
-    background: #ccc;
-    border-radius: 3px;
-}
-
-.article-author-top::-webkit-scrollbar-track {
-    background: transparent;
-}
 }
 
 /* ==========================================
@@ -588,4 +509,91 @@ body {
 .image-wrap,
 .footer-wrap {
     flex-shrink: 0;
+}
+
+/* ==========================================
+   Mobile social and academic links
+   ========================================== */
+
+/* 桌面端隐藏顶部的个人联系方式 */
+.mobile-social-links {
+    display: none;
+}
+
+@media only screen and (max-width: 599px) {
+
+    /* 移动端隐藏原来的左侧个人信息栏 */
+    .article-author-top {
+        display: none;
+    }
+
+    /* 网站名称与主导航之间的联系方式 */
+    .mobile-social-links {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: nowrap;
+        align-items: center;
+        justify-content: flex-start;
+
+        gap: 18px;
+
+        box-sizing: border-box;
+        width: auto;
+        min-width: 0;
+
+        margin: 0 16px 12px;
+        padding: 4px 0 8px;
+
+        overflow-x: auto;
+        overflow-y: hidden;
+        white-space: nowrap;
+
+        -webkit-overflow-scrolling: touch;
+
+        scrollbar-width: thin;
+        scrollbar-color: #ccc transparent;
+    }
+
+    /* 每个联系方式独立排列 */
+    .mobile-social-links > p {
+        flex: 0 0 auto;
+
+        margin: 0 !important;
+        padding: 0;
+
+        font-size: 0.8rem;
+        font-style: normal;
+        text-indent: 0;
+        white-space: nowrap;
+    }
+
+    /* 图标与文字对齐 */
+    .mobile-social-links a {
+        display: inline-flex;
+        align-items: center;
+        gap: 5px;
+
+        white-space: nowrap;
+        text-decoration: none;
+    }
+
+    /* SVG 图标大小 */
+    .mobile-social-links .bio-icon {
+        font-size: 1em;
+        flex-shrink: 0;
+    }
+
+    /* 横向滚动条 */
+    .mobile-social-links::-webkit-scrollbar {
+        height: 3px;
+    }
+
+    .mobile-social-links::-webkit-scrollbar-thumb {
+        background: #ccc;
+        border-radius: 3px;
+    }
+
+    .mobile-social-links::-webkit-scrollbar-track {
+        background: transparent;
+    }
 }
