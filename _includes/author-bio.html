@@ -1,3 +1,4 @@
+{% unless include.links_only %}
 <img src="{{ '/images/' | append: site.owner.avatar | relative_url }}"
      class="bio-photo"
      alt="{{ site.owner.name }} bio photo"
@@ -6,7 +7,7 @@
      decoding="async">
      
 <p>{{ site.owner.bio }}</p>
-
+{% endunless %}
 {% if site.owner.email %}<p style="text-indent:0;margin-top:1.5em;"><a href="mailto:{{ site.owner.email }}" target="_blank"><span class="bio-icon" aria-hidden="true">{% include icons/solid/envelope.svg %}</span> Email</a></p>{% endif %}
 
 {% if site.owner.cv %}<p style="text-indent:0;"><a href="{{ site.owner.cv }}"><span class="bio-icon" aria-hidden="true">{% include icons/solid/file.svg %}</span> My CV</a></p>{% endif %}
