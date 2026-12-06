@@ -483,3 +483,30 @@ html:has(.site-lightbox[open]) {
         height: auto;
     }
 }
+
+/* ==========================================
+   Sticky Footer
+   ========================================== */
+
+html {
+    height: 100%;
+}
+
+body {
+    min-height: 100vh;
+    min-height: 100dvh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* 正文自动填充剩余空间 */
+#main {
+    flex: 1 0 auto;
+}
+
+/* 导航栏和页脚保持原有高度 */
+.navigation-wrapper,
+.image-wrap,
+.footer-wrap {
+    flex-shrink: 0;
+}
