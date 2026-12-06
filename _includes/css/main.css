@@ -482,6 +482,56 @@ html:has(.site-lightbox[open]) {
         max-width: 100%;
         height: auto;
     }
+    /* 隐藏侧边栏头像 */
+.article-author-top > .bio-photo {
+    display: none;
+}
+
+/* 隐藏不包含链接的个人简介 */
+.article-author-top > p:not(:has(a)) {
+    display: none;
+}
+
+/* 社交链接横向排列 */
+.article-author-top > p {
+    flex: 0 0 auto;
+    margin: 0 !important;
+    padding: 0;
+
+    font-size: 0.8rem;
+    font-style: normal;
+    text-indent: 0;
+}
+
+/* 图标与文字垂直居中 */
+.article-author-top p a {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+
+    white-space: nowrap;
+    text-decoration: none;
+}
+
+/* 图标大小 */
+.article-author-top .bio-icon {
+    font-size: 1em;
+    flex-shrink: 0;
+}
+
+/* 横向滚动条 */
+.article-author-top::-webkit-scrollbar {
+    height: 3px;
+}
+
+.article-author-top::-webkit-scrollbar-thumb {
+    background: #ccc;
+    border-radius: 3px;
+}
+
+.article-author-top::-webkit-scrollbar-track {
+    background: transparent;
+}
 }
 
 /* ==========================================
