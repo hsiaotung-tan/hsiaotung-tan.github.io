@@ -482,7 +482,36 @@ html:has(.site-lightbox[open]) {
         max-width: 100%;
         height: auto;
     }
-    /* 隐藏侧边栏头像 */
+
+
+/* Mobile social and academic links */
+.article-author-top {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-items: center;
+    gap: 18px;
+
+    float: none;
+    box-sizing: border-box;
+    width: auto;
+
+    margin: 0 16px 20px;
+    padding: 8px 0 10px;
+
+    overflow-x: auto;
+    overflow-y: hidden;
+    white-space: nowrap;
+
+    -webkit-overflow-scrolling: touch;
+
+    scrollbar-width: thin;
+    scrollbar-color: #ccc transparent;
+
+    border-bottom: 1px solid #e5e5e5;
+}
+    
+/* 隐藏侧边栏头像 */
 .article-author-top > .bio-photo {
     display: none;
 }
